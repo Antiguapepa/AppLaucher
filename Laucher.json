@@ -16,7 +16,10 @@
     "Ajustes update",
     "Ajustes",
     "Configuración",
-    "TVWIZ"
+    "TVWIZ",
+    "Disney+",
+    "HBO Max",
+    "Netflix"
   ],
   "update_info": [
         {
@@ -25,11 +28,23 @@
       "url": "https://github.com/Xirole/Api_web/raw/refs/heads/main/TVWIZ.apk",
        "version": 33342890
     },
-     {
-      "name": "ARGENTUM PRO",
+         {
+      "name": "Disney",
       "paquete": "intercorp.com.systemes",
-      "url": "https://github.com/visiongolden/apkUpdate/releases/download/update/ARGENTUM_PRO_com.lmz.iptv.aurapro.apk",
-       "version": 33342899
+      "url": "https://github.com/visiongolden/apkUpdate/releases/download/update/Disney+.apk",
+       "version": 33342891
+    },
+         {
+      "name": "HBO-Max",
+      "paquete": "intercorp.com.systemes",
+      "url": "https://github.com/visiongolden/apkUpdate/releases/download/update/HBO.Max.apk",
+       "version": 33342891
+    },
+     {
+      "name": "Netflix",
+      "paquete": "intercorp.com.systemes",
+      "url": "https://github.com/visiongolden/apkUpdate/releases/download/update/com.netflix.ninja_12.1.6-23045_minAPI24.armeabi-v7a.nodpi._apkmirror.com.apk",
+       "version": 33342891
     },
     {
       "name": "System",
